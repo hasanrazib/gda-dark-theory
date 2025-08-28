@@ -1,0 +1,66 @@
+.edge {
+  stroke: white;
+  stroke-width: 1.5;
+  opacity: 0.7;
+  fill: none;
+}
+
+.edge.cross-world {
+  stroke: yellow;
+  stroke-width: 2;
+  opacity: 1;
+}
+
+.node {
+    stroke: black;
+    stroke-width: 1px;
+    fill: #ccc;
+    r: 6;
+}
+
+.node[data-world="Jonas"] {
+    fill: #1f77b4;
+}
+
+.node[data-world="Martha"] {
+    fill: #ff7f0e;
+}
+
+.node[data-world="Origin"] {
+    fill: #2ca02c;
+}
+
+.node[data-world="Origin(End)"] {
+    fill: #a03d2c;
+}
+
+.world-label {
+    fill: white;
+    font-size: 14px;
+    font-family: system-ui, sans-serif;
+}
+
+.band-bg:nth-child(odd) {
+    fill: #1e1e1e;
+}
+
+.band-bg:nth-child(even) {
+    fill: #2c2c2c;
+}
+
+.timeline-line {
+    stroke: #aaa;
+    stroke-width: 1;
+    stroke-dasharray: 6 4;
+}
+
+.timeline-tick {
+    stroke: #ccc;
+    stroke-width: 1;
+}
+
+.timeline-label {
+    fill: #ccc;
+    font-size: 12px;
+    text-anchor: middle;
+}

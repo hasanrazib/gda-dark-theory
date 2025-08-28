@@ -1,0 +1,51 @@
+ID,World,Date,Important Trigger,Death,Description,Characters
+491,Jonas,01-07-1953,TRUE,FALSE,Plans to build the power plant begin.,
+492,Jonas,05-11-1953,FALSE,FALSE,Erik's corpse appears in the bunker from 1986.,Erik Obendorf (J)
+493,Jonas,10-11-1953,FALSE,FALSE,The bodies of Erik and Yasin are found buried in a pile of sand in the nuclear plant.,Yasin Friese (J)
+494,Jonas,09-11-1953,FALSE,FALSE,Adult Helge disposes of Yasin's body.,"Helge Doppler (J), Yasin Friese (J)"
+495,Jonas,10-11-1953,FALSE,FALSE,Ulrich visits H.G. Tannhaus. child Jana and child Ines appear in the shop and talk about the bodies.,"Ulrich Nielsen (J), H.G. Tannhaus, Jana Nielsen (J), Ines Kahnwald (J)"
+496,Jonas,10-11-1953,FALSE,FALSE,Ulrich arrives from 2019.,Ulrich Nielsen (J)
+497,Jonas,10-11-1953,FALSE,FALSE,Ulrich met his grandmother Agnes and his father Tronte.,"Ulrich Nielsen (J), Agnes Nielsen (J), Tronte Nielsen (J)"
+498,Jonas,10-11-1953,FALSE,FALSE,Agnes and Tronte arrive to Winden.,"Agnes Nielsen (J), Tronte Nielsen (J)"
+499,Jonas,10-11-1953,FALSE,FALSE,Agnes and Tronte meet the Tiedemann's.,"Agnes Nielsen (J), Tronte Nielsen (J), Egon Tiedemann (J), Claudia Tiedemann (J), Doris Tiedemann (J)"
+500,Jonas,10-11-1953,FALSE,FALSE,Child Claudia teaches the town to Tronte. Helge accompanies them.,"Tronte Nielsen (J), Claudia Tiedemann (J), Helge Doppler (J), gretchen"
+501,Jonas,10-11-1953,FALSE,FALSE,Child Helge puts Gretchen in the cave.,"Helge Doppler (J), gretchen"
+502,Jonas,10-11-1953,FALSE,FALSE,Adult Ulrich leaves his phone at Adult H.G. Tannhaus' shop.,"Ulrich Nielsen (J), H.G. Tannhaus"
+503,Jonas,10-11-1953,FALSE,FALSE,Ulrich visits the police station and finds out that the little boy is Helge.,"Ulrich Nielsen (J), Helge Doppler (J), Egon Tiedemann (J)"
+504,Jonas,10-11-1953,TRUE,FALSE,Ulrich tries to kill little Helge so that he could prevent all the kids' murders.,"Ulrich Nielsen (J), Helge Doppler (J)"
+505,Jonas,11-11-1953,FALSE,FALSE,Adult Ulrich is arrested by adult Egon for Yasin and Erik's murders and the suspected murder of child Helge.,"Ulrich Nielsen (J), Egon Tiedemann (J)"
+506,Jonas,11-11-1953,FALSE,FALSE,Helge wakes up in the bunker.,Helge Doppler (J)
+507,Jonas,12-11-2019,FALSE,FALSE,Charlotte finds a 1953 newspaper article with a mugshot of Ulrich.,Charlotte Doppler (J)
+508,Jonas,11-11-1953,FALSE,FALSE,Claudia Tiedemann visits adult H.G. Tannhaus and asks him to build the time machine.,"H.G. Tannhaus, Claudia Tiedemann (J)"
+509,Jonas,12-11-1953,FALSE,FALSE,Child Helge goes to 1986 through the wormhole after touching Jonas.,"Jonas Kahnwald / Adam (J), Helge Doppler (J)"
+510,Jonas,23-06-1954,FALSE,FALSE,Adult Noah arrives from 1921.,Noah / Hanno Tauber (J)
+511,Jonas,23-06-1954,FALSE,FALSE,Agnes and Doris become lovers.,"Agnes Nielsen (J), Doris Tiedemann (J)"
+512,Jonas,23-06-1954,FALSE,FALSE,Daniel encourages Egon to have an affair.,"Egon Tiedemann (J), Daniel Kahnwald"
+513,Jonas,23-06-1954,FALSE,FALSE,Greta asks adult Noah to help with child Helge and gets him to speak.,"Greta Doppler (J), Helge Doppler (J), Noah / Hanno Tauber (J)"
+514,Jonas,23-06-1954,FALSE,FALSE,Child Helge returns home.,"Greta Doppler (J), Helge Doppler (J)"
+515,Jonas,23-06-1954,FALSE,FALSE,Adult Agnes tells adult Noah that old Claudia has the missing Triquetra pages on her.,"Agnes Nielsen (J), Noah / Hanno Tauber (J)"
+516,Jonas,23-06-1954,FALSE,TRUE,Adult Noah kills old Claudia.,"Noah / Hanno Tauber (J), Claudia Tiedemann (J)"
+517,Jonas,23-06-1954,FALSE,FALSE,Adult Noah looks at the pages old Claudia had on her and gets upset by what he learns about Charlotte.,Noah / Hanno Tauber (J)
+518,Jonas,23-06-1954,FALSE,FALSE,"Old Claudia visits adult H.G. Tannhaus, gives him A Journey Through Time and tells him to explain the machine to her one day.","Claudia Tiedemann (J), H.G. Tannhaus"
+519,Jonas,22-06-1954,FALSE,FALSE,Old Claudia buries the time machine in the future yard of adult Claudia.,Claudia Tiedemann (J)
+520,Jonas,23-06-1954,FALSE,FALSE,Adult Agnes meets old Claudia in the bunker and receives instructions to give the obituary to younger Claudia.,"Agnes Nielsen (J), Claudia Tiedemann (J)"
+521,Jonas,26-06-1954,FALSE,FALSE,Egon shows Helge a photo of old Claudia and he says she is the white devil.,"Egon Tiedemann (J), Helge Doppler (J)"
+522,Jonas,26-06-1954,FALSE,FALSE,Adult Hannah and adult Egon flirt.,"Egon Tiedemann (J), Hannah Kahnwald (J)"
+523,Jonas,26-06-1954,FALSE,FALSE,Adult Hannah arrives from 2020 and goes to adult Egon's office to try and find adult Ulrich.,"Hannah Kahnwald (J), Egon Tiedemann (J)"
+524,Jonas,26-06-1954,FALSE,FALSE,Adult Hannah asks adult Ulrich to choose between her and Katharina at the psychiatric hospital.,"Hannah Kahnwald (J), Ulrich Nielsen (J)"
+525,Jonas,26-06-1954,FALSE,FALSE,Adult Hannah abandons adult Ulrich.,"Hannah Kahnwald (J), Ulrich Nielsen (J)"
+526,Jonas,24-09-1954,FALSE,FALSE,Adult Egon have an affair with adult Hannah. he gives her the Saint Christopher pendant.,"Egon Tiedemann (J), Hannah Kahnwald (J)"
+527,Jonas,24-09-1954,FALSE,FALSE,Doris is worried about Agnes' disappearance.,"Doris Tiedemann (J), Egon Tiedemann (J)"
+528,Jonas,24-09-1954,FALSE,FALSE,"Doris finds a small handkerchief in the laundry with the H.T. initials. Hanno Tauber, the priest who disappeared with Agnes.",Doris Tiedemann (J)
+529,Jonas,24-09-1954,FALSE,FALSE,Adult Greta asks adult Egon to find Hanno Tauber.,"Greta Doppler (J), Egon Tiedemann (J)"
+530,Jonas,24-09-1954,FALSE,FALSE,Adult Doris goes to the church and meets the unknown man. She asks them about Agnes and he insinuates that her husband is cheating on her.,"Doris Tiedemann (J), Unknown"
+531,Jonas,24-09-1954,FALSE,FALSE,"Unknown man meets teen Tronte. He knows him and his mother. Actually the unknown man chose his name, Tronte.","Tronte Nielsen (J), Unknown"
+532,Jonas,24-09-1954,FALSE,FALSE,The unknown man gives teen Tronte a bracelet that belonged to his mother.,"Tronte Nielsen (J), Unknown"
+533,Jonas,24-09-1954,FALSE,FALSE,Teen Jana and teen Tronte make friends and he gifts her the bracelet.,"Tronte Nielsen (J), Jana Nielsen (J)"
+534,Jonas,24-09-1954,TRUE,FALSE,The unknown trio ambushed Winden's mayor and force him to sign the license to build the nuclear power plant.,Unknown
+535,Jonas,24-09-1954,FALSE,FALSE,Adult Hannah finds out she's pregnant.,Hannah Kahnwald (J)
+536,Jonas,24-09-1954,FALSE,FALSE,Adult Hannah tells Egon that she is pregnant and decides to abort. Egon recommends Dr. Obendorf.,"Hannah Kahnwald (J), Egon Tiedemann (J)"
+537,Jonas,24-09-1954,FALSE,FALSE,Adult Doris and adult Egon break up and Egon goes into depression.,"Egon Tiedemann (J), Doris Tiedemann (J)"
+538,Jonas,24-09-1954,FALSE,FALSE,Hannah meets a young Helene Albers and they become friends.,"Hannah Kahnwald (J), Helene Albers (J)"
+539,Jonas,24-09-1954,FALSE,FALSE,Adult Hannah decides not to abort and gives young Helene the Saint Christopher pendant.,"Hannah Kahnwald (J), Helene Albers (J)"
+540,Jonas,24-09-1954,FALSE,FALSE,Adult Hannah uses the time machine and leaves for 1888.,Hannah Kahnwald (J)

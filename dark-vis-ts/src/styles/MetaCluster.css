@@ -1,0 +1,150 @@
+
+:root {
+  /* Typography & Base Colors */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  /* Character Color Palette (Dark / Mysterious Theme) */
+  --color-jonas: #4B352A;
+  --color-martha: #CA7842;
+  --color-claudia: #B2CD9C;
+  --color-noah: #F0F2BD;
+  --color-ulrich: #A26745;
+  --color-elisabeth: #D9B382;
+  --color-charlotte: #8E9775;
+  --color-hannah: #FFE3A3;
+  --color-helge: #D4A276;
+  --color-bartosz: #7D7461;
+
+  /* World Band Background Colors */
+  --background-origin: #3B2F2F;
+  --background-jonas: #1E1B18;
+  --background-timeline: #403833;
+  --background-martha: #422d27;
+  --background-origin-end: #2C2C2C;
+
+  /* Timeline Label Color */
+  --timeline-label-color: #F0F2BD;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  background-color: var(--background-jonas);
+}
+
+#app {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #000;
+  padding: 12px 16px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  margin-bottom: 16px;
+}
+
+.toolbar h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.toolbar label {
+  font-weight: 600;
+}
+
+.toolbar select {
+  font-size: 14px;
+  padding: 4px 8px;
+}
+
+#custom-resolution-inputs {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#custom-resolution-inputs input {
+  width: 100px;
+}
+
+/* World Band Backgrounds */
+.band-bg[data-world="Origin"] {
+  fill: var(--background-origin);
+}
+
+.band-bg[data-world="Jonas"] {
+  fill: var(--background-jonas);
+}
+
+.band-bg[data-world="Timeline"] {
+  fill: var(--background-timeline);
+}
+
+.band-bg[data-world="Martha"] {
+  fill: var(--background-martha);
+}
+
+.band-bg[data-world="Origin (End)"] {
+  fill: var(--background-origin-end);
+}
+
+/* Cluster Edges */
+path.cluster-edge {
+  fill: none;
+}
+
+path.cluster-edge.cross-world {
+  stroke-dasharray: 5 3;
+  stroke-linecap: square;
+}
+
+
+.cluster-edge.time-travel {
+  stroke-width: 2px;
+  fill: none;
+  pointer-events: none;
+}
+
+/* Labels */
+.timeline-label {
+  font-size: 120px;
+  font-weight: bold;
+  fill: var(--timeline-label-color);
+  text-shadow: 1px 1px 2px #000000aa;
+  font-family: 'Cinzel', serif;
+  opacity: 0.6;
+}
+
+.world-label {
+  font-size: 64px;
+  fill: rgba(255, 255, 255, 0.04);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  pointer-events: none;
+  user-select: none;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.mystery-heading {
+  font-family: 'IM Fell English SC', serif;
+  font-size: 172px;
+  fill: #f6f3c7;
+  opacity: 0.9;
+  pointer-events: none;
+}

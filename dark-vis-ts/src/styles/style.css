@@ -1,0 +1,62 @@
+svg {
+  overflow: hidden;
+}
+
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+}
+
+#app {
+    padding: 2rem;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.toolbar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #000;
+    padding: 12px 16px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    margin-bottom: 16px;
+}
+
+.toolbar h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.toolbar label {
+    font-weight: 600;
+}
+
+.toolbar select {
+    font-size: 14px;
+    padding: 4px 8px;
+}
+
+#custom-resolution-inputs {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#custom-resolution-inputs input {
+    width: 100px;
+}
